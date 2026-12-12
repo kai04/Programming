@@ -16,12 +16,9 @@ int minDistance(string word1, string word2) {
     //initialize
     for(int i=0;i<=n;i++){
         dp[i][0]=i;
-        // dp[0][i]=0;
     }
-
     for(int i=0;i<=m;i++){
         dp[0][i]=i;
-        // dp[0][i]=0;
     }
 
     for(int i=1;i<=n;i++){
@@ -49,7 +46,9 @@ int minDistance(string word1, string word2) {
     // cout<<dp[n][m]<<endl;
 
     return dp[n][m];
-    }
+}
+
+
 int edit(string s1,string s2,int m,int n,vector<vector<int> > &dp){
     
     if(m==0)

@@ -1,4 +1,9 @@
 //https://leetcode.com/problems/fizz-buzz-multithreaded/submissions/
+
+
+#include <bits/stdc++.h>
+using namespace std;
+
 class FizzBuzz {
 private:
     int n;
@@ -6,8 +11,8 @@ private:
 
 public:
     int i;
-    std::condition_variable cv;
-    std::mutex m;
+    condition_variable cv;
+    mutex m;
     FizzBuzz(int n) {
         this->n = n;
         i = 1;

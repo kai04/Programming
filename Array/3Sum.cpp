@@ -1,4 +1,7 @@
 //https://leetcode.com/problems/3sum/
+#include<bits/stdc++.h>
+using namespace std
+
 class Solution {
 public:
     vector<vector<int>> twoSum(vector<pair<int,int>> &m, int l, int h,int x){
